@@ -1,0 +1,11 @@
+node_modules
+**/node_modules
+.env
+.env.*
+!.env.example
+.git
+assets
+*.mp4
+**/dist
+backups
+*.db
