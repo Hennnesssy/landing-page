@@ -1,0 +1,4 @@
+services:
+  api:
+    environment:
+      TELEGRAM_MODE: webhook

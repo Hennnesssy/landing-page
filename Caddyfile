@@ -1,0 +1,8 @@
+{$DOMAIN} {
+	header {
+		Strict-Transport-Security "max-age=31536000; includeSubDomains"
+		-Server
+	}
+	# Caddy replaces X-Forwarded-For with the real client address for untrusted clients.
+	reverse_proxy web:8080
+}
