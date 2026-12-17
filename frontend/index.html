@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#070B1F" />
+    <title>NEON ARENA — Computer Gaming Club</title>
+    <meta name="description" content="NEON ARENA: high-end gaming PCs, private rooms and tournaments. Book your seat tonight." />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23070B1F'/%3E%3Cpath d='M8 23V9l16 14V9' fill='none' stroke='%2322E4FF' stroke-width='3'/%3E%3C/svg%3E" />
+    <link rel="preload" as="image" href="/frames/frame_001.webp" type="image/webp" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <a class="logo" href="#top" aria-label="NEON ARENA home">NEON<span>ARENA</span></a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Toggle menu"><span></span><span></span></button>
+      <nav id="nav" class="nav">
+        <a href="#about">About</a>
+        <a href="#rooms">Rooms &amp; PCs</a>
+        <a href="#prices">Prices</a>
+        <a href="#contacts">Contacts</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="hero" aria-label="Hero">
+        <canvas id="hero-canvas" class="hero__canvas" aria-hidden="true"></canvas>
+        <div class="hero__vignette" aria-hidden="true"></div>
+        <div class="hero__overlay" id="hero-overlay">
+          <p class="eyebrow">Computer gaming club</p>
+          <h1 class="neon-text">Level up your<br />night</h1>
+          <p class="hero__sub">Top-tier rigs, mechanical keyboards, 240&nbsp;Hz screens and open doors until&nbsp;6&nbsp;AM.</p>
+          <a class="btn btn--cta" href="#contacts">Book now</a>
+        </div>
+        <div class="hero__scroll-hint" id="scroll-hint" aria-hidden="true">Scroll<span></span></div>
+        <div class="loader" id="loader" role="status" aria-live="polite">
+          <div class="loader__bar"><i id="loader-fill"></i></div>
+          <p><span id="loader-pct">0</span>% loading</p>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="container">
+          <h2 class="section__title">About <em>the club</em></h2>
+          <div class="about">
+            <p>NEON ARENA is a place where your gear never holds you back. We built a club for people who care about frame rates, latency and a good chair. Come alone, bring a team, or just try something new.</p>
+            <ul class="stats">
+              <li><strong>40</strong><span>gaming PCs</span></li>
+              <li><strong>240&nbsp;Hz</strong><span>monitors</span></li>
+              <li><strong>24/7</strong><span>weekend hours</span></li>
+              <li><strong>1&nbsp;Gbit</strong><span>fibre</span></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt" id="rooms">
+        <div class="container">
+          <h2 class="section__title">Rooms <em>&amp; PCs</em></h2>
+          <div class="cards">
+            <article class="card">
+              <h3>Standard hall</h3>
+              <p class="card__meta">30 seats</p>
+              <ul><li>RTX 4060 · Ryzen 5</li><li>27″ 165&nbsp;Hz</li><li>Mechanical keyboard</li></ul>
+            </article>
+            <article class="card card--featured">
+              <h3>VIP zone</h3>
+              <p class="card__meta">8 seats</p>
+              <ul><li>RTX 4080 · Ryzen 7</li><li>27″ 240&nbsp;Hz</li><li>Premium chairs, quiet area</li></ul>
+            </article>
+            <article class="card">
+              <h3>Bootcamp room</h3>
+              <p class="card__meta">5 seats, private</p>
+              <ul><li>Team of five</li><li>Voice-friendly, soundproof</li><li>Big screen for VOD review</li></ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="prices">
+        <div class="container">
+          <h2 class="section__title">Prices</h2>
+          <div class="cards">
+            <article class="card price">
+              <h3>Standard</h3>
+              <p class="price__value">$3<small>/hour</small></p>
+              <ul><li>Standard hall</li><li>Free drinks refill</li></ul>
+            </article>
+            <article class="card price card--featured">
+              <h3>VIP</h3>
+              <p class="price__value">$5<small>/hour</small></p>
+              <ul><li>VIP zone</li><li>Priority booking</li></ul>
+            </article>
+            <article class="card price">
+              <h3>Night pass</h3>
+              <p class="price__value">$15<small>/10 pm – 6 am</small></p>
+              <ul><li>Any hall</li><li>Snack included</li></ul>
+            </article>
+          </div>
+          <p class="note">Placeholder prices — update before launch.</p>
+        </div>
+      </section>
+
+      <section class="section section--alt" id="contacts">
+        <div class="container contacts">
+          <div class="contacts__info">
+            <h2 class="section__title">Contacts</h2>
+            <p>Leave a request and an administrator will call or message you back to confirm your booking.</p>
+            <ul class="info-list">
+              <li><span>Address</span>12 Neon Street, Example City</li>
+              <li><span>Hours</span>Daily 12:00 – 06:00</li>
+              <li><span>Phone</span>+1 202 555 0123</li>
+            </ul>
+            <div class="map-placeholder" role="img" aria-label="Map placeholder">Map placeholder</div>
+          </div>
+
+          <form class="form card" id="contact-form" novalidate>
+            <h3>Request a callback</h3>
+
+            <div class="field">
+              <label for="f-name">Your name *</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" maxlength="60" required />
+              <p class="field__error" data-error-for="name" aria-live="polite"></p>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="f-phone">Phone</label>
+                <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="30" placeholder="+1 202 555 0123" />
+                <p class="field__error" data-error-for="phone" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <label for="f-tg">Telegram</label>
+                <input id="f-tg" name="telegram" type="text" autocomplete="off" maxlength="33" placeholder="@username" />
+                <p class="field__error" data-error-for="telegram" aria-live="polite"></p>
+              </div>
+            </div>
+            <p class="hint">Phone or Telegram — at least one is required.</p>
+
+            <div class="field">
+              <label for="f-time">Preferred contact time</label>
+              <select id="f-time" name="preferredTime">
+                <option value="any">Any time</option>
+                <option value="morning">Morning (8–12)</option>
+                <option value="afternoon">Afternoon (12–17)</option>
+                <option value="evening">Evening (17–22)</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="f-msg">Message <span class="opt">(optional)</span></label>
+              <textarea id="f-msg" name="message" rows="3" maxlength="1000"></textarea>
+              <p class="counter"><span id="msg-count">0</span>/1000</p>
+              <p class="field__error" data-error-for="message" aria-live="polite"></p>
+            </div>
+
+            <!-- Honeypot: invisible to people, bots fill it in -->
+            <div class="hp" aria-hidden="true">
+              <label for="f-website">Website</label>
+              <input id="f-website" name="website" type="text" tabindex="-1" autocomplete="off" />
+            </div>
+
+            <div class="field field--check">
+              <input id="f-consent" name="consent" type="checkbox" />
+              <label for="f-consent">I agree to the processing of my personal data to handle this request. *</label>
+              <p class="field__error" data-error-for="consent" aria-live="polite"></p>
+            </div>
+
+            <div id="turnstile" class="turnstile"></div>
+            <p class="field__error" data-error-for="captcha" aria-live="polite"></p>
+
+            <button class="btn btn--cta btn--block" type="submit" id="submit-btn"><span class="btn__label">Send request</span><span class="spinner" aria-hidden="true"></span></button>
+            <div class="form__status" id="form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">© <span id="year"></span> NEON ARENA. All rights reserved.</footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
